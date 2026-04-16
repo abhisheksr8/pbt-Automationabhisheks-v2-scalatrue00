@@ -1,0 +1,1 @@
+# Automationabhisheks_scalatrue00_v2_PBT_External Repository
